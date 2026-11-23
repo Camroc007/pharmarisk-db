@@ -3384,15 +3384,6 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "15060089610011",
-    "product_name": "Timolol 10mg tablets (Somex Pharma) 30 tablet 3 x 10 tablets",
-    "ingredients": "Timolol maleate",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
     "gtin": "15060089610066",
     "product_name": "Co-cyprindiol 2000microgram/35microgram tablets (Somex Pharma) 63 tablet 3 x 21 tablets",
     "ingredients": "Cyproterone acetate + Ethinylestradiol",
@@ -3567,6 +3558,15 @@
     "gtin": "15060089610356",
     "product_name": "Perindopril erbumine 8mg tablets (Somex Pharma) 30 tablet 3 x 10 tablets",
     "ingredients": "Perindopril erbumine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "15060089610370",
+    "product_name": "Pyridoxine 50mg tablets (Somex Pharma) 28 tablet 2 x 14 tablets",
+    "ingredients": "Pyridoxine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -37218,6 +37218,33 @@
     "gtin": "3838989773328",
     "product_name": "Repaglinide 500microgram tablets (Krka UK Ltd) 30 tablet 2 x 15 tablets",
     "ingredients": "Repaglinide",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "3838989774851",
+    "product_name": "Mirtazapine 15mg orodispersible tablets sugar free (Krka UK Ltd) 30 tablet",
+    "ingredients": "Mirtazapine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "3838989774868",
+    "product_name": "Mirtazapine 30mg orodispersible tablets sugar free (Krka UK Ltd) 30 tablet",
+    "ingredients": "Mirtazapine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "3838989774875",
+    "product_name": "Mirtazapine 45mg orodispersible tablets sugar free (Krka UK Ltd) 30 tablet",
+    "ingredients": "Mirtazapine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -145404,6 +145431,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "4052682087790",
+    "product_name": "Benzylpenicillin sodium 600mg powder for solution for injection vials (Fresenius Kabi Ltd) 10 vial",
+    "ingredients": "Benzylpenicillin sodium",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "4052682088452",
     "product_name": "Otulfi 90mg/1ml solution for injection pre-filled pens (Fresenius Kabi Ltd) 1 pre-filled disposable injection",
     "ingredients": "Ustekinumab",
@@ -193995,6 +194031,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "4251575907614",
+    "product_name": "Melatonin 2mg modified-release tablets (Aristo Pharma Ltd) 30 tablet 2 x 15 tablets",
+    "ingredients": "Melatonin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "4251575908031",
     "product_name": "Ivermectin 3mg tablets (Aristo Pharma Ltd) 4 tablet",
     "ingredients": "Ivermectin",
@@ -196075,7 +196120,7 @@
   },
   {
     "gtin": "4750341001964",
-    "product_name": "Tramadol 100mg/2ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Tramadol 100mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Tramadol hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196084,7 +196129,7 @@
   },
   {
     "gtin": "4750341002121",
-    "product_name": "Atracurium besilate 25mg/2.5ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Atracurium besilate 25mg/2.5ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Atracurium besilate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196093,7 +196138,7 @@
   },
   {
     "gtin": "4750341002138",
-    "product_name": "Atracurium besilate 50mg/5ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Atracurium besilate 50mg/5ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Atracurium besilate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196102,7 +196147,7 @@
   },
   {
     "gtin": "4750341002572",
-    "product_name": "Morphine sulfate 10mg/1ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Morphine sulfate 10mg/1ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Morphine sulfate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196111,7 +196156,7 @@
   },
   {
     "gtin": "4750341002589",
-    "product_name": "Morphine sulfate 15mg/1ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Morphine sulfate 15mg/1ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Morphine sulfate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196120,7 +196165,7 @@
   },
   {
     "gtin": "4750341002596",
-    "product_name": "Morphine sulfate 30mg/1ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Morphine sulfate 30mg/1ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Morphine sulfate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196129,7 +196174,7 @@
   },
   {
     "gtin": "4750341002800",
-    "product_name": "Oxycodone 10mg/1ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Oxycodone 10mg/1ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Oxycodone hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196138,7 +196183,7 @@
   },
   {
     "gtin": "4750341002817",
-    "product_name": "Oxycodone 20mg/2ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Oxycodone 20mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Oxycodone hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196147,7 +196192,7 @@
   },
   {
     "gtin": "4750341002824",
-    "product_name": "Oxycodone 50mg/1ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Oxycodone 50mg/1ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Oxycodone hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196156,7 +196201,7 @@
   },
   {
     "gtin": "4750341003050",
-    "product_name": "Rocuronium bromide 50mg/5ml solution for injection vials (AS Kalceks) 10 vial",
+    "product_name": "Rocuronium bromide 50mg/5ml solution for injection vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Rocuronium bromide",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196165,7 +196210,7 @@
   },
   {
     "gtin": "4750341004019",
-    "product_name": "Alfentanil 5mg/10ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Alfentanil 5mg/10ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Alfentanil hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196174,7 +196219,7 @@
   },
   {
     "gtin": "4750341004040",
-    "product_name": "Cisatracurium besilate 10mg/5ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Cisatracurium besilate 10mg/5ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Cisatracurium besilate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196183,7 +196228,7 @@
   },
   {
     "gtin": "4750341004057",
-    "product_name": "Cisatracurium besilate 20mg/10ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Cisatracurium besilate 20mg/10ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Cisatracurium besilate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196192,7 +196237,7 @@
   },
   {
     "gtin": "4750341004088",
-    "product_name": "Alfentanil 1mg/2ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Alfentanil 1mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Alfentanil hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196201,7 +196246,7 @@
   },
   {
     "gtin": "4750341004101",
-    "product_name": "Magnesium sulfate 10% (magnesium 0.4mmol/ml) solution for injection 10ml ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Magnesium sulfate 10% (magnesium 0.4mmol/ml) solution for injection 10ml ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Magnesium sulfate heptahydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196210,7 +196255,7 @@
   },
   {
     "gtin": "4750341004118",
-    "product_name": "Magnesium sulfate 50% (magnesium 2mmol/ml) solution for injection 2ml ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Magnesium sulfate 50% (magnesium 2mmol/ml) solution for injection 2ml ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Magnesium sulfate heptahydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196219,7 +196264,7 @@
   },
   {
     "gtin": "4750341004125",
-    "product_name": "Magnesium sulfate 50% (magnesium 2mmol/ml) solution for injection 10ml ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Magnesium sulfate 50% (magnesium 2mmol/ml) solution for injection 10ml ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Magnesium sulfate heptahydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196228,7 +196273,7 @@
   },
   {
     "gtin": "4750341004422",
-    "product_name": "Dexmedetomidine 200micrograms/2ml concentrate for solution for infusion ampoules (AS Kalceks) 25 ampoule",
+    "product_name": "Dexmedetomidine 200micrograms/2ml concentrate for solution for infusion ampoules (Grindeks Kalceks UK Ltd) 25 ampoule",
     "ingredients": "Dexmedetomidine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196237,7 +196282,7 @@
   },
   {
     "gtin": "4750341004439",
-    "product_name": "Dexmedetomidine 200micrograms/2ml concentrate for solution for infusion ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Dexmedetomidine 200micrograms/2ml concentrate for solution for infusion ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Dexmedetomidine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196246,7 +196291,7 @@
   },
   {
     "gtin": "4750341004613",
-    "product_name": "Sodium oxybate 500mg/ml oral solution sugar free (AS Kalceks) 180 ml",
+    "product_name": "Sodium oxybate 500mg/ml oral solution sugar free (Grindeks Kalceks UK Ltd) 180 ml",
     "ingredients": "Sodium oxybate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196255,7 +196300,7 @@
   },
   {
     "gtin": "4750341004651",
-    "product_name": "Hyoscine butylbromide 20mg/1ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Hyoscine butylbromide 20mg/1ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Hyoscine butylbromide",
     "ingredients_with_risk_data": [
       "Hyoscine butylbromide"
@@ -196274,7 +196319,7 @@
   },
   {
     "gtin": "4750341005085",
-    "product_name": "Midazolam 50mg/10ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Midazolam 50mg/10ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Midazolam hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196283,7 +196328,7 @@
   },
   {
     "gtin": "4750341005160",
-    "product_name": "Noradrenaline (base) 10mg/10ml concentrate for solution for infusion ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Noradrenaline (base) 10mg/10ml concentrate for solution for infusion ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Noradrenaline acid tartrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196292,7 +196337,7 @@
   },
   {
     "gtin": "4750341005238",
-    "product_name": "Noradrenaline (base) 1mg/1ml concentrate for solution for infusion ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Noradrenaline (base) 1mg/1ml concentrate for solution for infusion ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Noradrenaline acid tartrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196301,7 +196346,7 @@
   },
   {
     "gtin": "4750341005290",
-    "product_name": "Noradrenaline (base) 4mg/4ml concentrate for solution for infusion ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Noradrenaline (base) 4mg/4ml concentrate for solution for infusion ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Noradrenaline acid tartrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196310,7 +196355,7 @@
   },
   {
     "gtin": "4750341005405",
-    "product_name": "Noradrenaline (base) 8mg/8ml concentrate for solution for infusion ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Noradrenaline (base) 8mg/8ml concentrate for solution for infusion ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Noradrenaline acid tartrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196319,7 +196364,7 @@
   },
   {
     "gtin": "4750341005566",
-    "product_name": "Midazolam 15mg/3ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Midazolam 15mg/3ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Midazolam hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196328,7 +196373,7 @@
   },
   {
     "gtin": "4750341005696",
-    "product_name": "Dexmedetomidine 1mg/10ml concentrate for solution for infusion vials (AS Kalceks) 4 vial",
+    "product_name": "Dexmedetomidine 1mg/10ml concentrate for solution for infusion vials (Grindeks Kalceks UK Ltd) 4 vial",
     "ingredients": "Dexmedetomidine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196337,7 +196382,7 @@
   },
   {
     "gtin": "4750341005702",
-    "product_name": "Dexmedetomidine 400micrograms/4ml concentrate for solution for infusion vials (AS Kalceks) 4 vial",
+    "product_name": "Dexmedetomidine 400micrograms/4ml concentrate for solution for infusion vials (Grindeks Kalceks UK Ltd) 4 vial",
     "ingredients": "Dexmedetomidine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196346,7 +196391,7 @@
   },
   {
     "gtin": "4750341006068",
-    "product_name": "Furosemide 20mg/2ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Furosemide 20mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Furosemide",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196355,7 +196400,7 @@
   },
   {
     "gtin": "4750341006075",
-    "product_name": "Furosemide 40mg/4ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Furosemide 40mg/4ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Furosemide",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196364,8 +196409,17 @@
   },
   {
     "gtin": "4750341006174",
-    "product_name": "Fentanyl 500micrograms/10ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Fentanyl 500micrograms/10ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Fentanyl citrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "4750341006433",
+    "product_name": "Cisatracurium besilate 5mg/2.5ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
+    "ingredients": "Cisatracurium besilate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -196382,7 +196436,7 @@
   },
   {
     "gtin": "4750341006631",
-    "product_name": "Fentanyl 100micrograms/2ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Fentanyl 100micrograms/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Fentanyl citrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196391,7 +196445,7 @@
   },
   {
     "gtin": "4750341006945",
-    "product_name": "Esketamine 50mg/2ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Esketamine 50mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Esketamine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196400,7 +196454,7 @@
   },
   {
     "gtin": "4750341007133",
-    "product_name": "Noradrenaline (base) 2mg/2ml concentrate for solution for infusion ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Noradrenaline (base) 2mg/2ml concentrate for solution for infusion ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Noradrenaline acid tartrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196409,7 +196463,7 @@
   },
   {
     "gtin": "4750341007737",
-    "product_name": "Esketamine 250mg/10ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Esketamine 250mg/10ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Esketamine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196418,7 +196472,7 @@
   },
   {
     "gtin": "4750341007744",
-    "product_name": "Esketamine 25mg/5ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Esketamine 25mg/5ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Esketamine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196427,7 +196481,7 @@
   },
   {
     "gtin": "4750341007973",
-    "product_name": "Midazolam 5mg/5ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Midazolam 5mg/5ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Midazolam hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196436,7 +196490,7 @@
   },
   {
     "gtin": "4750341007980",
-    "product_name": "Ondansetron 4mg/2ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Ondansetron 4mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Ondansetron hydrochloride dihydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196445,7 +196499,7 @@
   },
   {
     "gtin": "4750341007997",
-    "product_name": "Ondansetron 8mg/4ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Ondansetron 8mg/4ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Ondansetron hydrochloride dihydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196454,7 +196508,7 @@
   },
   {
     "gtin": "4750341008178",
-    "product_name": "Palonosetron 250micrograms/5ml solution for injection vials (AS Kalceks) 1 vial",
+    "product_name": "Palonosetron 250micrograms/5ml solution for injection vials (Grindeks Kalceks UK Ltd) 1 vial",
     "ingredients": "Palonosetron hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196463,7 +196517,7 @@
   },
   {
     "gtin": "4750341008307",
-    "product_name": "Ondansetron 8mg/4ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Ondansetron 8mg/4ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Ondansetron hydrochloride dihydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196472,7 +196526,7 @@
   },
   {
     "gtin": "4750341008703",
-    "product_name": "Midazolam 5mg/5ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Midazolam 5mg/5ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Midazolam hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196481,7 +196535,7 @@
   },
   {
     "gtin": "4750341008864",
-    "product_name": "Dexamethasone (base) 3.3mg/1ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Dexamethasone (base) 3.3mg/1ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Dexamethasone sodium phosphate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196490,7 +196544,7 @@
   },
   {
     "gtin": "4750341008871",
-    "product_name": "Dexamethasone (base) 6.6mg/2ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Dexamethasone (base) 6.6mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Dexamethasone sodium phosphate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196499,7 +196553,7 @@
   },
   {
     "gtin": "4750341010096",
-    "product_name": "Furosemide 50mg/5ml solution for injection ampoules (AS Kalceks) 10 ampoule",
+    "product_name": "Furosemide 50mg/5ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule",
     "ingredients": "Furosemide",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196508,7 +196562,7 @@
   },
   {
     "gtin": "4750341013608",
-    "product_name": "Ceftriaxone 1g powder for solution for injection vials (AS Kalceks) 10 vial",
+    "product_name": "Ceftriaxone 1g powder for solution for injection vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Ceftriaxone sodium",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196517,7 +196571,7 @@
   },
   {
     "gtin": "4750341013615",
-    "product_name": "Ceftriaxone 2g powder for solution for injection vials (AS Kalceks) 10 vial",
+    "product_name": "Ceftriaxone 2g powder for solution for injection vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Ceftriaxone sodium",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196526,7 +196580,7 @@
   },
   {
     "gtin": "4750341013622",
-    "product_name": "Piperacillin 2g / Tazobactam 250mg powder for solution for infusion vials (AS Kalceks) 10 vial",
+    "product_name": "Piperacillin 2g / Tazobactam 250mg powder for solution for infusion vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Piperacillin sodium + Tazobactam sodium",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196535,7 +196589,7 @@
   },
   {
     "gtin": "4750341013639",
-    "product_name": "Piperacillin 4g / Tazobactam 500mg powder for solution for infusion vials (AS Kalceks) 10 vial",
+    "product_name": "Piperacillin 4g / Tazobactam 500mg powder for solution for infusion vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Piperacillin sodium + Tazobactam sodium",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196544,7 +196598,7 @@
   },
   {
     "gtin": "4750341014100",
-    "product_name": "Pantoprazole 40mg powder for solution for injection vials (AS Kalceks) 1 vial",
+    "product_name": "Pantoprazole 40mg powder for solution for injection vials (Grindeks Kalceks UK Ltd) 1 vial",
     "ingredients": "Pantoprazole sodium sesquihydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196553,7 +196607,7 @@
   },
   {
     "gtin": "4750341014360",
-    "product_name": "Piperacillin 2g / Tazobactam 250mg powder for solution for infusion vials (AS Kalceks) 1 vial",
+    "product_name": "Piperacillin 2g / Tazobactam 250mg powder for solution for infusion vials (Grindeks Kalceks UK Ltd) 1 vial",
     "ingredients": "Piperacillin sodium + Tazobactam sodium",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196562,7 +196616,7 @@
   },
   {
     "gtin": "4750341016036",
-    "product_name": "Calcium folinate 100mg/10ml solution for injection vials (AS Kalceks) 1 vial",
+    "product_name": "Calcium folinate 100mg/10ml solution for injection vials (Grindeks Kalceks UK Ltd) 1 vial",
     "ingredients": "Calcium folinate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196571,7 +196625,7 @@
   },
   {
     "gtin": "4750341016043",
-    "product_name": "Calcium folinate 100mg/10ml solution for injection vials (AS Kalceks) 10 vial",
+    "product_name": "Calcium folinate 100mg/10ml solution for injection vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Calcium folinate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196580,7 +196634,7 @@
   },
   {
     "gtin": "4750341016050",
-    "product_name": "Calcium folinate 300mg/30ml solution for injection vials (AS Kalceks) 1 vial",
+    "product_name": "Calcium folinate 300mg/30ml solution for injection vials (Grindeks Kalceks UK Ltd) 1 vial",
     "ingredients": "Calcium folinate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196589,7 +196643,7 @@
   },
   {
     "gtin": "4750341016067",
-    "product_name": "Calcium folinate 50mg/5ml solution for injection vials (AS Kalceks) 10 vial",
+    "product_name": "Calcium folinate 50mg/5ml solution for injection vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Calcium folinate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196598,7 +196652,7 @@
   },
   {
     "gtin": "4750341016098",
-    "product_name": "Oxaliplatin 50mg/10ml concentrate for solution for infusion vials (AS Kalceks) 1 vial",
+    "product_name": "Oxaliplatin 50mg/10ml concentrate for solution for infusion vials (Grindeks Kalceks UK Ltd) 1 vial",
     "ingredients": "Oxaliplatin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196607,7 +196661,7 @@
   },
   {
     "gtin": "4750341016104",
-    "product_name": "Oxaliplatin 100mg/20ml concentrate for solution for infusion vials (AS Kalceks) 1 vial",
+    "product_name": "Oxaliplatin 100mg/20ml concentrate for solution for infusion vials (Grindeks Kalceks UK Ltd) 1 vial",
     "ingredients": "Oxaliplatin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196616,7 +196670,7 @@
   },
   {
     "gtin": "4750341016111",
-    "product_name": "Oxaliplatin 200mg/40ml concentrate for solution for infusion vials (AS Kalceks) 1 vial",
+    "product_name": "Oxaliplatin 200mg/40ml concentrate for solution for infusion vials (Grindeks Kalceks UK Ltd) 1 vial",
     "ingredients": "Oxaliplatin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196625,7 +196679,7 @@
   },
   {
     "gtin": "4750341016289",
-    "product_name": "Ondansetron 4mg/2ml solution for injection ampoules (AS Kalceks) 5 ampoule",
+    "product_name": "Ondansetron 4mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 5 ampoule",
     "ingredients": "Ondansetron hydrochloride dihydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196634,7 +196688,7 @@
   },
   {
     "gtin": "4750341016609",
-    "product_name": "Calcium folinate 50mg/5ml solution for injection vials (AS Kalceks) 1 vial",
+    "product_name": "Calcium folinate 50mg/5ml solution for injection vials (Grindeks Kalceks UK Ltd) 1 vial",
     "ingredients": "Calcium folinate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196643,7 +196697,7 @@
   },
   {
     "gtin": "4750341016630",
-    "product_name": "Calcium folinate 200mg/20ml solution for injection vials (AS Kalceks) 10 vial",
+    "product_name": "Calcium folinate 200mg/20ml solution for injection vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Calcium folinate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196652,7 +196706,7 @@
   },
   {
     "gtin": "4750341016647",
-    "product_name": "Calcium folinate 300mg/30ml solution for injection vials (AS Kalceks) 10 vial",
+    "product_name": "Calcium folinate 300mg/30ml solution for injection vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Calcium folinate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -196661,8 +196715,26 @@
   },
   {
     "gtin": "4750341016661",
-    "product_name": "Calcium folinate 500mg/50ml solution for infusion vials (AS Kalceks) 10 vial",
+    "product_name": "Calcium folinate 500mg/50ml solution for infusion vials (Grindeks Kalceks UK Ltd) 10 vial",
     "ingredients": "Calcium folinate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "4750341017309",
+    "product_name": "Midazolam 10mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule 2 x 5 x 2ml ampoules",
+    "ingredients": "Midazolam hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "4750341018429",
+    "product_name": "Clindamycin 300mg/2ml solution for injection ampoules (Grindeks Kalceks UK Ltd) 10 ampoule 2 x 5 x 2ml ampoules",
+    "ingredients": "Clindamycin phosphate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -215063,6 +215135,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5000477836244",
+    "product_name": "Olbas menthol pastilles (G.R. Lane Health Products Ltd) 20 pastille 2 x 10 pastilles",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5000477861987",
     "product_name": "Teangi Tea Tree & Witch Hazel cream (G.R. Lane Health Products Ltd) 28 gram",
     "ingredients": "Camphor + Eucalyptus oil + Hamamelis water + Melaleuca oil + Methyl salicylate + Zinc oxide",
@@ -227750,6 +227831,33 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5011309160819",
+    "product_name": "Exattent XL 10mg capsules (Genus Pharmaceuticals Ltd) 30 capsule",
+    "ingredients": "Methylphenidate hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5011309160918",
+    "product_name": "Exattent XL 20mg capsules (Genus Pharmaceuticals Ltd) 30 capsule",
+    "ingredients": "Methylphenidate hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5011309161014",
+    "product_name": "Exattent XL 30mg capsules (Genus Pharmaceuticals Ltd) 30 capsule",
+    "ingredients": "Methylphenidate hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5011309162813",
     "product_name": "Dasatinib 50mg tablets (Thornton & Ross Ltd) 60 tablet 5 x 12 tablets",
     "ingredients": "Dasatinib monohydrate",
@@ -230571,7 +230679,7 @@
   },
   {
     "gtin": "5012252103250",
-    "product_name": "Levothyroxine sodium 100microgram tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Levothyroxine sodium 100microgram tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Levothyroxine sodium anhydrous",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -230580,7 +230688,7 @@
   },
   {
     "gtin": "5012252103267",
-    "product_name": "Levothyroxine sodium 50microgram tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Levothyroxine sodium 50microgram tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Levothyroxine sodium anhydrous",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -230589,7 +230697,7 @@
   },
   {
     "gtin": "5012252103359",
-    "product_name": "Imipramine 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Imipramine 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Imipramine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -260800,7 +260908,7 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5013457031072",
+    "gtin": "5013457031065",
     "product_name": "Comirnaty JN.1 COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection pre-filled syringes (Pfizer Ltd) 10 dose",
     "ingredients": "",
     "ingredients_with_risk_data": [],
@@ -303683,6 +303791,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5017007603894",
+    "product_name": "Baclofen 10mg tablets (NorthStar Healthcare Unlimited Company) 84 tablet 6 x 14 tablets",
+    "ingredients": "Baclofen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5017007603931",
     "product_name": "Ajovy 225mg/1.5ml solution for injection pre-filled pens (Teva UK Ltd) 3 pre-filled disposable injection",
     "ingredients": "Fremanezumab",
@@ -305297,6 +305414,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5017123003608",
+    "product_name": "Vildagliptin 50mg tablets (Crescent Pharma Ltd) 56 tablet 4 x 14 tablets",
+    "ingredients": "Vildagliptin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5017123003660",
     "product_name": "Nefopam 30mg tablets (Crescent Pharma Ltd) 90 tablet 6 x 15 tablets",
     "ingredients": "Nefopam hydrochloride",
@@ -305468,6 +305594,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5017123005558",
+    "product_name": "Fenofibrate micronised 160mg tablets (Crescent Pharma Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Fenofibrate micronised",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5017123006067",
     "product_name": "Co-careldopa 12.5mg/50mg tablets (Crescent Pharma Ltd) 90 tablet 9 x 10 tablets",
     "ingredients": "Carbidopa monohydrate + Levodopa",
@@ -305480,6 +305615,42 @@
     "gtin": "5017123006074",
     "product_name": "Co-careldopa 25mg/100mg tablets (Crescent Pharma Ltd) 100 tablet 10 x 10 tablets",
     "ingredients": "Carbidopa monohydrate + Levodopa",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123006340",
+    "product_name": "Rivaroxaban 2.5mg tablets (Crescent Pharma Ltd) 56 tablet",
+    "ingredients": "Rivaroxaban",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123006357",
+    "product_name": "Rivaroxaban 10mg tablets (Crescent Pharma Ltd) 30 tablet",
+    "ingredients": "Rivaroxaban",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123006364",
+    "product_name": "Rivaroxaban 15mg tablets (Crescent Pharma Ltd) 28 tablet",
+    "ingredients": "Rivaroxaban",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123006371",
+    "product_name": "Rivaroxaban 20mg tablets (Crescent Pharma Ltd) 28 tablet",
+    "ingredients": "Rivaroxaban",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -306496,6 +306667,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5017123128219",
+    "product_name": "Methyldopa 250mg tablets (Crescent Pharma Ltd) 56 tablet",
+    "ingredients": "Methyldopa (anhydrous)",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5017123141997",
     "product_name": "Phenoxymethylpenicillin 125mg/5ml oral solution sugar free (Crescent Pharma Ltd) 100 ml",
     "ingredients": "Phenoxymethylpenicillin potassium",
@@ -307000,6 +307180,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5017123287138",
+    "product_name": "Nitrazepam 5mg tablets (Crescent Pharma Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Nitrazepam",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5017123288142",
     "product_name": "Ondansetron 4mg tablets (Crescent Pharma Ltd) 30 tablet 3 x 10 tablets",
     "ingredients": "Ondansetron hydrochloride dihydrate",
@@ -307324,6 +307513,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5017123388149",
+    "product_name": "Tamoxifen 10mg tablets (Crescent Pharma Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Tamoxifen citrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5017123431029",
     "product_name": "Atenolol 50mg tablets (Crescent Pharma Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Atenolol",
@@ -307336,6 +307534,15 @@
     "gtin": "5017123432026",
     "product_name": "Atenolol 100mg tablets (Crescent Pharma Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Atenolol",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123435164",
+    "product_name": "Dihydrocodeine 30mg tablets (Crescent Pharma Ltd) 100 tablet 10 x 10 tablets",
+    "ingredients": "Dihydrocodeine tartrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -338169,7 +338376,7 @@
   },
   {
     "gtin": "5025903000341",
-    "product_name": "Carvedilol 6.25mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
+    "product_name": "Carvedilol 6.25mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Carvedilol",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -338205,7 +338412,7 @@
   },
   {
     "gtin": "5025903000426",
-    "product_name": "Carvedilol 25mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
+    "product_name": "Carvedilol 25mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Carvedilol",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -338727,7 +338934,7 @@
   },
   {
     "gtin": "5025903001294",
-    "product_name": "Lamotrigine 100mg dispersible tablets sugar free (A A H Pharmaceuticals Ltd) 56 tablet",
+    "product_name": "Lamotrigine 100mg dispersible tablets sugar free (A A H Pharmaceuticals Ltd) 56 tablet 4 x 14 tablets",
     "ingredients": "Lamotrigine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -338835,7 +339042,7 @@
   },
   {
     "gtin": "5025903001508",
-    "product_name": "Azathioprine 25mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
+    "product_name": "Azathioprine 25mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Azathioprine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -338862,7 +339069,7 @@
   },
   {
     "gtin": "5025903001539",
-    "product_name": "Codeine 60mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Codeine 60mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Codeine phosphate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -339150,7 +339357,7 @@
   },
   {
     "gtin": "5025903001898",
-    "product_name": "Bendroflumethiazide 2.5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Bendroflumethiazide 2.5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Bendroflumethiazide",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -339159,7 +339366,7 @@
   },
   {
     "gtin": "5025903001904",
-    "product_name": "Bendroflumethiazide 5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Bendroflumethiazide 5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Bendroflumethiazide",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -339195,7 +339402,7 @@
   },
   {
     "gtin": "5025903001942",
-    "product_name": "Codeine 15mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Codeine 15mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Codeine phosphate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -339249,7 +339456,7 @@
   },
   {
     "gtin": "5025903002024",
-    "product_name": "Oxytetracycline 250mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Oxytetracycline 250mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Oxytetracycline dihydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -339501,7 +339708,7 @@
   },
   {
     "gtin": "5025903002383",
-    "product_name": "Cimetidine 200mg tablets (A A H Pharmaceuticals Ltd) 60 tablet 4 x 15 tablets",
+    "product_name": "Cimetidine 200mg tablets (A A H Pharmaceuticals Ltd) 60 tablet",
     "ingredients": "Cimetidine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -339510,7 +339717,7 @@
   },
   {
     "gtin": "5025903002420",
-    "product_name": "Isosorbide mononitrate 10mg tablets (A A H Pharmaceuticals Ltd) 56 tablet",
+    "product_name": "Isosorbide mononitrate 10mg tablets (A A H Pharmaceuticals Ltd) 56 tablet 2 x 28 tablets",
     "ingredients": "Isosorbide mononitrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -339618,7 +339825,7 @@
   },
   {
     "gtin": "5025903002635",
-    "product_name": "Ursodeoxycholic acid 150mg tablets (A A H Pharmaceuticals Ltd) 60 tablet",
+    "product_name": "Ursodeoxycholic acid 150mg tablets (A A H Pharmaceuticals Ltd) 60 tablet 6 x 10 tablets",
     "ingredients": "Ursodeoxycholic acid",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -339711,7 +339918,7 @@
   },
   {
     "gtin": "5025903002741",
-    "product_name": "Bezafibrate 200mg tablets (A A H Pharmaceuticals Ltd) 100 tablet",
+    "product_name": "Bezafibrate 200mg tablets (A A H Pharmaceuticals Ltd) 100 tablet 10 x 10 tablets",
     "ingredients": "Bezafibrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -340265,7 +340472,7 @@
   },
   {
     "gtin": "5025903003571",
-    "product_name": "Gliclazide 80mg tablets (A A H Pharmaceuticals Ltd) 60 tablet 4 x 15 tablets",
+    "product_name": "Gliclazide 80mg tablets (A A H Pharmaceuticals Ltd) 60 tablet",
     "ingredients": "Gliclazide",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -340472,7 +340679,7 @@
   },
   {
     "gtin": "5025903003861",
-    "product_name": "Dihydrocodeine 30mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Dihydrocodeine 30mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Dihydrocodeine tartrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -340499,7 +340706,7 @@
   },
   {
     "gtin": "5025903003915",
-    "product_name": "Enalapril 5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Enalapril 5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Enalapril maleate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -341746,7 +341953,7 @@
   },
   {
     "gtin": "5025903005995",
-    "product_name": "Perindopril erbumine 4mg tablets (A A H Pharmaceuticals Ltd) 30 tablet 3 x 10 tablets",
+    "product_name": "Perindopril erbumine 4mg tablets (A A H Pharmaceuticals Ltd) 30 tablet",
     "ingredients": "Perindopril erbumine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -342061,7 +342268,7 @@
   },
   {
     "gtin": "5025903006626",
-    "product_name": "Amlodipine 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
+    "product_name": "Amlodipine 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Amlodipine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -342565,7 +342772,7 @@
   },
   {
     "gtin": "5025903007678",
-    "product_name": "Bisoprolol 7.5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
+    "product_name": "Bisoprolol 7.5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Bisoprolol fumarate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -342710,7 +342917,7 @@
   },
   {
     "gtin": "5025903008071",
-    "product_name": "Famciclovir 250mg tablets (A A H Pharmaceuticals Ltd) 21 tablet 3 x 7 tablets",
+    "product_name": "Famciclovir 250mg tablets (A A H Pharmaceuticals Ltd) 21 tablet",
     "ingredients": "Famciclovir",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -342800,7 +343007,7 @@
   },
   {
     "gtin": "5025903008224",
-    "product_name": "Pantoprazole 40mg gastro-resistant tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Pantoprazole 40mg gastro-resistant tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
     "ingredients": "Pantoprazole sodium sesquihydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -343178,7 +343385,7 @@
   },
   {
     "gtin": "5025903009054",
-    "product_name": "Aspirin 75mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Aspirin 75mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Aspirin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -343673,7 +343880,7 @@
   },
   {
     "gtin": "5025903009894",
-    "product_name": "Lacidipine 4mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
+    "product_name": "Lacidipine 4mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Lacidipine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -343790,7 +343997,7 @@
   },
   {
     "gtin": "5025903010081",
-    "product_name": "Atorvastatin 80mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Atorvastatin 80mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
     "ingredients": "Atorvastatin calcium trihydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -344123,7 +344330,7 @@
   },
   {
     "gtin": "5025903010814",
-    "product_name": "Valsartan 40mg capsules (A A H Pharmaceuticals Ltd) 28 capsule 2 x 14 capsules",
+    "product_name": "Valsartan 40mg capsules (A A H Pharmaceuticals Ltd) 28 capsule 4 x 7 capsules",
     "ingredients": "Valsartan",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -344457,7 +344664,7 @@
   },
   {
     "gtin": "5025903011644",
-    "product_name": "Isotretinoin 20mg capsules (A A H Pharmaceuticals Ltd) 30 capsule",
+    "product_name": "Isotretinoin 20mg capsules (A A H Pharmaceuticals Ltd) 30 capsule 3 x 10 capsules",
     "ingredients": "Isotretinoin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -344538,7 +344745,7 @@
   },
   {
     "gtin": "5025903011804",
-    "product_name": "Donepezil 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Donepezil 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Donepezil hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -344547,7 +344754,7 @@
   },
   {
     "gtin": "5025903011811",
-    "product_name": "Donepezil 5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
+    "product_name": "Donepezil 5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Donepezil hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -344673,7 +344880,7 @@
   },
   {
     "gtin": "5025903011989",
-    "product_name": "Quetiapine 25mg tablets (A A H Pharmaceuticals Ltd) 60 tablet",
+    "product_name": "Quetiapine 25mg tablets (A A H Pharmaceuticals Ltd) 60 tablet 6 x 10 tablets",
     "ingredients": "Quetiapine fumarate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -344682,7 +344889,7 @@
   },
   {
     "gtin": "5025903011996",
-    "product_name": "Quetiapine 300mg tablets (A A H Pharmaceuticals Ltd) 60 tablet 6 x 10 tablets",
+    "product_name": "Quetiapine 300mg tablets (A A H Pharmaceuticals Ltd) 60 tablet",
     "ingredients": "Quetiapine fumarate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -344925,7 +345132,7 @@
   },
   {
     "gtin": "5025903012313",
-    "product_name": "Tolterodine 1mg tablets (A A H Pharmaceuticals Ltd) 56 tablet 4 x 14 tablets",
+    "product_name": "Tolterodine 1mg tablets (A A H Pharmaceuticals Ltd) 56 tablet",
     "ingredients": "Tolterodine tartrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -345132,7 +345339,7 @@
   },
   {
     "gtin": "5025903013488",
-    "product_name": "Lymecycline 408mg capsules (A A H Pharmaceuticals Ltd) 56 capsule 4 x 14 capsules",
+    "product_name": "Lymecycline 408mg capsules (A A H Pharmaceuticals Ltd) 56 capsule 8 x 7 capsules",
     "ingredients": "Lymecycline",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -345330,7 +345537,7 @@
   },
   {
     "gtin": "5025903014867",
-    "product_name": "Topiramate 50mg tablets (A A H Pharmaceuticals Ltd) 60 tablet 6 x 10 tablets",
+    "product_name": "Topiramate 50mg tablets (A A H Pharmaceuticals Ltd) 60 tablet",
     "ingredients": "Topiramate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -345377,15 +345584,6 @@
     "gtin": "5025903014928",
     "product_name": "Fluconazole 150mg capsules (A A H Pharmaceuticals Ltd) 1 capsule",
     "ingredients": "Fluconazole",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
-    "gtin": "5025903014942",
-    "product_name": "Clobazam 10mg/5ml oral suspension sugar free (A A H Pharmaceuticals Ltd) 150 ml",
-    "ingredients": "Clobazam",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -345618,7 +345816,7 @@
   },
   {
     "gtin": "5025903015918",
-    "product_name": "Orlistat 120mg capsules (A A H Pharmaceuticals Ltd) 84 capsule 6 x 14 capsules",
+    "product_name": "Orlistat 120mg capsules (A A H Pharmaceuticals Ltd) 84 capsule",
     "ingredients": "Orlistat",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -345699,7 +345897,7 @@
   },
   {
     "gtin": "5025903016106",
-    "product_name": "Irbesartan 300mg / Hydrochlorothiazide 12.5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
+    "product_name": "Irbesartan 300mg / Hydrochlorothiazide 12.5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Hydrochlorothiazide + Irbesartan",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -345753,7 +345951,7 @@
   },
   {
     "gtin": "5025903016236",
-    "product_name": "Esomeprazole 40mg gastro-resistant capsules (A A H Pharmaceuticals Ltd) 28 capsule 4 x 7 capsules",
+    "product_name": "Esomeprazole 40mg gastro-resistant capsules (A A H Pharmaceuticals Ltd) 28 capsule 2 x 14 capsules",
     "ingredients": "Esomeprazole",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -346014,7 +346212,7 @@
   },
   {
     "gtin": "5025903016892",
-    "product_name": "Escitalopram 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
+    "product_name": "Escitalopram 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Escitalopram oxalate",
     "ingredients_with_risk_data": [
       "Escitalopram oxalate"
@@ -346065,7 +346263,7 @@
   },
   {
     "gtin": "5025903016922",
-    "product_name": "Tranylcypromine 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Tranylcypromine 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Tranylcypromine sulfate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -346371,7 +346569,7 @@
   },
   {
     "gtin": "5025903018032",
-    "product_name": "Pregabalin 200mg capsules (A A H Pharmaceuticals Ltd) 84 capsule 12 x 7 capsules",
+    "product_name": "Pregabalin 200mg capsules (A A H Pharmaceuticals Ltd) 84 capsule 6 x 14 capsules",
     "ingredients": "Pregabalin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -346589,6 +346787,15 @@
     "gtin": "5025903019060",
     "product_name": "Amlodipine 5mg/5ml oral solution sugar free (A A H Pharmaceuticals Ltd) 150 ml",
     "ingredients": "Amlodipine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5025903019077",
+    "product_name": "Clobazam 10mg/5ml oral suspension sugar free (A A H Pharmaceuticals Ltd) 150 ml",
+    "ingredients": "Clobazam",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -347190,7 +347397,7 @@
   },
   {
     "gtin": "5025903039273",
-    "product_name": "Minoxidil 2.5mg tablets (A A H Pharmaceuticals Ltd) 60 tablet 6 x 10 tablets",
+    "product_name": "Minoxidil 2.5mg tablets (A A H Pharmaceuticals Ltd) 60 tablet",
     "ingredients": "Minoxidil",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -347282,15 +347489,6 @@
     "gtin": "5025903039440",
     "product_name": "Brivaracetam 10mg tablets (A A H Pharmaceuticals Ltd) 14 tablet",
     "ingredients": "Brivaracetam",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
-    "gtin": "5025903039457",
-    "product_name": "Saxagliptin 2.5mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
-    "ingredients": "Saxagliptin hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -348270,7 +348468,7 @@
   },
   {
     "gtin": "5025903082224",
-    "product_name": "Levothyroxine sodium 12.5microgram tablets (A A H Pharmaceuticals Ltd) 28 tablet",
+    "product_name": "Levothyroxine sodium 12.5microgram tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
     "ingredients": "Levothyroxine sodium anhydrous",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -348279,7 +348477,7 @@
   },
   {
     "gtin": "5025903082231",
-    "product_name": "Levothyroxine sodium 75microgram tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
+    "product_name": "Levothyroxine sodium 75microgram tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Levothyroxine sodium anhydrous",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -348432,7 +348630,7 @@
   },
   {
     "gtin": "5025903082750",
-    "product_name": "Olmesartan medoxomil 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Olmesartan medoxomil 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Olmesartan medoxomil",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -348577,7 +348775,7 @@
   },
   {
     "gtin": "5025903083283",
-    "product_name": "Etoricoxib 60mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
+    "product_name": "Etoricoxib 60mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Etoricoxib",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -349093,7 +349291,7 @@
   },
   {
     "gtin": "5025903085263",
-    "product_name": "Sildenafil 20mg tablets (A A H Pharmaceuticals Ltd) 90 tablet 9 x 10 tablets",
+    "product_name": "Sildenafil 20mg tablets (A A H Pharmaceuticals Ltd) 90 tablet",
     "ingredients": "Sildenafil citrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -349309,7 +349507,7 @@
   },
   {
     "gtin": "5025903085942",
-    "product_name": "Atomoxetine 10mg capsules (A A H Pharmaceuticals Ltd) 28 capsule 4 x 7 capsules",
+    "product_name": "Atomoxetine 10mg capsules (A A H Pharmaceuticals Ltd) 28 capsule 2 x 14 capsules",
     "ingredients": "Atomoxetine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -349318,7 +349516,7 @@
   },
   {
     "gtin": "5025903085966",
-    "product_name": "Atomoxetine 18mg capsules (A A H Pharmaceuticals Ltd) 28 capsule 2 x 14 capsules",
+    "product_name": "Atomoxetine 18mg capsules (A A H Pharmaceuticals Ltd) 28 capsule 4 x 7 capsules",
     "ingredients": "Atomoxetine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -349345,7 +349543,7 @@
   },
   {
     "gtin": "5025903086024",
-    "product_name": "Atomoxetine 60mg capsules (A A H Pharmaceuticals Ltd) 28 capsule 4 x 7 capsules",
+    "product_name": "Atomoxetine 60mg capsules (A A H Pharmaceuticals Ltd) 28 capsule 2 x 14 capsules",
     "ingredients": "Atomoxetine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -349957,7 +350155,7 @@
   },
   {
     "gtin": "5025903088417",
-    "product_name": "Metformin 1g modified-release tablets (A A H Pharmaceuticals Ltd) 56 tablet",
+    "product_name": "Metformin 1g modified-release tablets (A A H Pharmaceuticals Ltd) 56 tablet 4 x 14 tablets",
     "ingredients": "Metformin hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -350137,7 +350335,7 @@
   },
   {
     "gtin": "5025903089100",
-    "product_name": "Prucalopride 1mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 4 x 7 tablets",
+    "product_name": "Prucalopride 1mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Prucalopride succinate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -350755,7 +350953,7 @@
   },
   {
     "gtin": "5025903091172",
-    "product_name": "Apixaban 5mg tablets (A A H Pharmaceuticals Ltd) 56 tablet",
+    "product_name": "Apixaban 5mg tablets (A A H Pharmaceuticals Ltd) 56 tablet 4 x 14 tablets",
     "ingredients": "Apixaban",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -351802,7 +352000,7 @@
   },
   {
     "gtin": "5025903094333",
-    "product_name": "Rivaroxaban 2.5mg tablets (A A H Pharmaceuticals Ltd) 56 tablet 4 x 14 tablets",
+    "product_name": "Rivaroxaban 2.5mg tablets (A A H Pharmaceuticals Ltd) 56 tablet 8 x 7 tablets",
     "ingredients": "Rivaroxaban",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -378520,7 +378718,7 @@
   },
   {
     "gtin": "5037562203285",
-    "product_name": "Ramipril 1.25mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
+    "product_name": "Ramipril 1.25mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
     "ingredients": "Ramipril",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -379169,7 +379367,7 @@
   },
   {
     "gtin": "5037563003976",
-    "product_name": "Lisinopril 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet",
+    "product_name": "Lisinopril 10mg tablets (A A H Pharmaceuticals Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Lisinopril",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -393071,15 +393269,6 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5051089991005",
-    "product_name": "Bisoprolol 2.5mg tablets (NorthStar Healthcare Unlimited Company) 28 tablet 2 x 14 tablets",
-    "ingredients": "Bisoprolol fumarate",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
     "gtin": "5051089991012",
     "product_name": "Bisoprolol 3.75mg tablets (NorthStar Healthcare Unlimited Company) 28 tablet 2 x 14 tablets",
     "ingredients": "Bisoprolol fumarate",
@@ -393372,15 +393561,6 @@
     "gtin": "5051089991494",
     "product_name": "Folpik XL 2.5mg tablets (NorthStar Healthcare Unlimited Company) 28 tablet 4 x 7 tablets",
     "ingredients": "Felodipine",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
-    "gtin": "5051089991500",
-    "product_name": "Baclofen 10mg tablets (NorthStar Healthcare Unlimited Company) 84 tablet 6 x 14 tablets",
-    "ingredients": "Baclofen",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -432529,6 +432709,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5054290006605",
+    "product_name": "Omjjara 200mg tablets (GlaxoSmithKline UK Ltd) 30 tablet",
+    "ingredients": "Momelotinib dihydrochloride monohydrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5054290006612",
     "product_name": "Omjjara 100mg tablets (GlaxoSmithKline UK Ltd) 30 tablet",
     "ingredients": "Momelotinib dihydrochloride monohydrate",
@@ -432540,15 +432729,6 @@
   {
     "gtin": "5054290006629",
     "product_name": "Omjjara 150mg tablets (GlaxoSmithKline UK Ltd) 30 tablet",
-    "ingredients": "Momelotinib dihydrochloride monohydrate",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
-    "gtin": "5054290006636",
-    "product_name": "Omjjara 200mg tablets (GlaxoSmithKline UK Ltd) 30 tablet",
     "ingredients": "Momelotinib dihydrochloride monohydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -439358,6 +439538,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5055215640720",
+    "product_name": "Acetic acid (glacial) 3% solution (Special Order) 100 ml",
+    "ingredients": "Acetic acid glacial",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5055215640799",
     "product_name": "Chelsea night cream (Special Order) 100 gram",
     "ingredients": "Betamethasone dipropionate + Coal tar solution strong + Salicylic acid",
@@ -440045,15 +440234,6 @@
     "gtin": "5055215661435",
     "product_name": "Atropine 40micrograms/2ml solution for injection ampoules (Special Order) 10 ampoule",
     "ingredients": "Atropine sulfate",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
-    "gtin": "5055215661466",
-    "product_name": "Acetic acid (glacial) 3% solution (Special Order) 100 ml",
-    "ingredients": "Acetic acid glacial",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -461199,6 +461379,33 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5060014446930",
+    "product_name": "Methylphenidate 5mg tablets (Genesis Pharmaceuticals Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Methylphenidate hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060014446947",
+    "product_name": "Methylphenidate 10mg tablets (Genesis Pharmaceuticals Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Methylphenidate hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060014446954",
+    "product_name": "Methylphenidate 20mg tablets (Genesis Pharmaceuticals Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Methylphenidate hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5060018880013",
     "product_name": "Ultra Chloraseptic 0.71% anaesthetic throat spray original (Prestige Brands (UK) Ltd) 15 ml",
     "ingredients": "Benzocaine",
@@ -481004,18 +481211,18 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5060089610250",
-    "product_name": "Glimepiride 1mg tablets (Consilient Health Ltd) 30 tablet",
-    "ingredients": "Glimepiride",
+    "gtin": "5060089610014",
+    "product_name": "Timolol 10mg tablets (Somex Pharma) 30 tablet 3 x 10 tablets",
+    "ingredients": "Timolol maleate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
     "side_effects_summary": []
   },
   {
-    "gtin": "5060089610373",
-    "product_name": "Pyridoxine 50mg tablets (Somex Pharma) 28 tablet 2 x 14 tablets",
-    "ingredients": "Pyridoxine hydrochloride",
+    "gtin": "5060089610250",
+    "product_name": "Glimepiride 1mg tablets (Consilient Health Ltd) 30 tablet",
+    "ingredients": "Glimepiride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -501433,6 +501640,24 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5060204167928",
+    "product_name": "Pramipexole 350microgram tablets (Glenmark Pharmaceuticals Europe Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Pramipexole dihydrochloride monohydrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060204167935",
+    "product_name": "Pramipexole 350microgram tablets (Glenmark Pharmaceuticals Europe Ltd) 100 tablet 10 x 10 tablets",
+    "ingredients": "Pramipexole dihydrochloride monohydrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5060204168048",
     "product_name": "Omeprazole 10mg/15ml oral solution unit dose sugar free (Glenmark Pharmaceuticals Europe Ltd) 14 unit dose",
     "ingredients": "Omeprazole",
@@ -510329,6 +510554,51 @@
   {
     "gtin": "5060286634059",
     "product_name": "Aymes Actagain Creme dessert creamy caramel (Aymes International Ltd) 500 gram 4 x 125 pots",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060286634738",
+    "product_name": "Aymes ActaSolve Shake powder simply neutral (Aymes International Ltd) 1600 gram 1 x 1600g pot",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060286634745",
+    "product_name": "Aymes ActaSolve Shake powder smooth vanilla (Aymes International Ltd) 1600 gram 1 x 1600g pot",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060286634752",
+    "product_name": "Aymes ActaSolve Shake powder banana milkshake (Aymes International Ltd) 1600 gram 1 x 1600g pot",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060286634769",
+    "product_name": "Aymes ActaSolve Shake powder classic chocolate (Aymes International Ltd) 1600 gram 1 x 1600g pot",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060286634776",
+    "product_name": "Aymes ActaSolve Shake powder strawberry burst (Aymes International Ltd) 1600 gram 1 x 1600g pot",
     "ingredients": "",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -561228,6 +561498,24 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5061093630395",
+    "product_name": "Naproxen 250mg tablets (Novumgen Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Naproxen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5061093630401",
+    "product_name": "Naproxen 500mg tablets (Novumgen Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Naproxen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5061105990004",
     "product_name": "Tadalafil 2.5mg tablets (Umedica Laboratories UK Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Tadalafil",
@@ -564985,6 +565273,15 @@
     "gtin": "5065022822196",
     "product_name": "Brivaracetam 100mg tablets (Altair Science Ltd) 56 tablet 4 x 14 tablets",
     "ingredients": "Brivaracetam",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5065023542000",
+    "product_name": "Povidone-Iodine 5% eye drops 20ml unit dose preservative free (uniQ Pharma Ltd) 4 unit dose",
+    "ingredients": "Povidone-Iodine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -569173,6 +569470,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5208063007508",
+    "product_name": "Dexamethasone (base) 3.3mg/1ml solution for injection ampoules (Kent Pharma (UK) Ltd) 20 ampoule",
+    "ingredients": "Dexamethasone sodium phosphate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5208063007614",
     "product_name": "Gentamicin 80mg/2ml solution for injection ampoules (Kent Pharma (UK) Ltd) 20 ampoule",
     "ingredients": "Gentamicin sulfate",
@@ -570415,7 +570721,7 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5391500440911",
+    "gtin": "5391500440928",
     "product_name": "Metaperex 400unit capsules (Kora Healthcare) 60 capsule 6 x 10 capsules",
     "ingredients": "Alpha tocopherol",
     "ingredients_with_risk_data": [],
@@ -573517,15 +573823,6 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5391512457020",
-    "product_name": "Dobutamine 250mg/20ml concentrate for solution for infusion ampoules (Hikma Pharmaceuticals International Ltd) 10 ampoule 2 x 5 x 20ml ampoules",
-    "ingredients": "Dobutamine hydrochloride",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
     "gtin": "5391512457105",
     "product_name": "Rocuronium bromide 50mg/5ml solution for injection vials (Hikma Pharmaceuticals International Ltd) 10 vial",
     "ingredients": "Rocuronium bromide",
@@ -573971,6 +574268,15 @@
     "gtin": "5391513951299",
     "product_name": "Prednisolone 1mg gastro-resistant tablets (Phoenix Labs Ltd) 100 tablet",
     "ingredients": "Prednisolone",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5391513952555",
+    "product_name": "Podophyllotoxin 0.15% cream (Phoenix Labs Ltd) 5 gram",
+    "ingredients": "Podophyllotoxin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -608347,7 +608653,7 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5714764111838",
+    "gtin": "5714764111845",
     "product_name": "Lorazepam 4mg/1ml solution for injection ampoules (Macure Pharma UK Ltd) 10 ampoule",
     "ingredients": "Lorazepam",
     "ingredients_with_risk_data": [],
@@ -690070,6 +690376,15 @@
     "gtin": "7613421037529",
     "product_name": "Posaconazole 100mg gastro-resistant tablets (Sandoz Ltd) 96 tablet 8 x 12 tablets",
     "ingredients": "Posaconazole",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "7613421039066",
+    "product_name": "Bisoprolol 2.5mg tablets (NorthStar Healthcare Unlimited Company) 28 tablet 2 x 14 tablets",
+    "ingredients": "Bisoprolol fumarate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
