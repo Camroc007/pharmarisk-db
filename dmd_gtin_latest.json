@@ -3627,24 +3627,6 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "15060089610547",
-    "product_name": "Azithromycin 250mg tablets (Somex Pharma) 4 tablet",
-    "ingredients": "Azithromycin",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
-    "gtin": "15060089610554",
-    "product_name": "Azithromycin 250mg tablets (Somex Pharma) 6 tablet",
-    "ingredients": "Azithromycin",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
     "gtin": "15060089610578",
     "product_name": "Azithromycin 500mg tablets (Somex Pharma) 3 tablet",
     "ingredients": "Azithromycin",
@@ -18053,7 +18035,7 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "3574660634655",
+    "gtin": "3574660634662",
     "product_name": "Benadryl Allergy Liquid Release 10mg capsules (McNeil Products Ltd) 7 capsule",
     "ingredients": "Cetirizine hydrochloride",
     "ingredients_with_risk_data": [],
@@ -18161,16 +18143,7 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "3574661012261",
-    "product_name": "Nicorette Icy White 2mg medicated chewing gum (McNeil Products Ltd) 25 piece",
-    "ingredients": "Nicotine",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
-    "gtin": "3574661013053",
+    "gtin": "3574661012209",
     "product_name": "Nicorette Freshmint 2mg medicated chewing gum (McNeil Products Ltd) 25 piece",
     "ingredients": "Nicotine",
     "ingredients_with_risk_data": [],
@@ -18179,8 +18152,17 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "3574661013060",
+    "gtin": "3574661012216",
     "product_name": "Nicorette Freshmint 4mg medicated chewing gum (McNeil Products Ltd) 25 piece",
+    "ingredients": "Nicotine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "3574661012261",
+    "product_name": "Nicorette Icy White 2mg medicated chewing gum (McNeil Products Ltd) 25 piece",
     "ingredients": "Nicotine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -194403,6 +194385,24 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "4260020522203",
+    "product_name": "Bethanechol chloride 10mg tablets (InfectoPharm Ltd) 100 tablet 10 x 10 tablets",
+    "ingredients": "Bethanechol chloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "4260020522210",
+    "product_name": "Bethanechol chloride 25mg tablets (InfectoPharm Ltd) 100 tablet 10 x 10 tablets",
+    "ingredients": "Bethanechol chloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "4260056110559",
     "product_name": "Ismo 10 tablets (Esteve Pharmaceuticals Ltd) 60 tablet 3 x 20 tablets",
     "ingredients": "Isosorbide mononitrate",
@@ -305341,6 +305341,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5017123003004",
+    "product_name": "Moclobemide 150mg tablets (Crescent Pharma Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Moclobemide",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5017123003103",
     "product_name": "Oseltamivir 75mg capsules (Crescent Pharma Ltd) 10 capsule",
     "ingredients": "Oseltamivir phosphate",
@@ -305390,6 +305399,15 @@
     "gtin": "5017123003509",
     "product_name": "Sildenafil 50mg tablets (Crescent Pharma Ltd) 4 tablet",
     "ingredients": "Sildenafil citrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123003554",
+    "product_name": "Trazodone 50mg capsules (Crescent Pharma Ltd) 84 capsule 6 x 14 capsules",
+    "ingredients": "Trazodone hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -305480,6 +305498,33 @@
     "gtin": "5017123004025",
     "product_name": "Imatinib 100mg tablets (Crescent Pharma Ltd) 30 tablet 3 x 10 tablets",
     "ingredients": "Imatinib mesilate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123004049",
+    "product_name": "Imatinib 400mg tablets (Crescent Pharma Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Imatinib mesilate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123004063",
+    "product_name": "Ticagrelor 60mg tablets (Crescent Pharma Ltd) 56 tablet 4 x 14 tablets",
+    "ingredients": "Ticagrelor",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123004070",
+    "product_name": "Ticagrelor 90mg tablets (Crescent Pharma Ltd) 56 tablet 4 x 14 tablets",
+    "ingredients": "Ticagrelor",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -305603,6 +305648,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5017123005565",
+    "product_name": "Fenofibrate micronised 200mg capsules (Crescent Pharma Ltd) 28 capsule 2 x 14 capsules",
+    "ingredients": "Fenofibrate micronised",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5017123006067",
     "product_name": "Co-careldopa 12.5mg/50mg tablets (Crescent Pharma Ltd) 90 tablet 9 x 10 tablets",
     "ingredients": "Carbidopa monohydrate + Levodopa",
@@ -305678,6 +305732,33 @@
     "gtin": "5017123006753",
     "product_name": "Abiraterone 250mg tablets (Crescent Pharma Ltd) 120 tablet",
     "ingredients": "Abiraterone acetate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123007316",
+    "product_name": "Ranolazine 375mg modified-release tablets (Crescent Pharma Ltd) 60 tablet 6 x 10 tablets",
+    "ingredients": "Ranolazine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123007323",
+    "product_name": "Ranolazine 500mg modified-release tablets (Crescent Pharma Ltd) 60 tablet 6 x 10 tablets",
+    "ingredients": "Ranolazine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123007330",
+    "product_name": "Ranolazine 750mg modified-release tablets (Crescent Pharma Ltd) 60 tablet 6 x 10 tablets",
+    "ingredients": "Ranolazine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -307515,6 +307596,15 @@
   {
     "gtin": "5017123388149",
     "product_name": "Tamoxifen 10mg tablets (Crescent Pharma Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Tamoxifen citrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5017123389146",
+    "product_name": "Tamoxifen 20mg tablets (Crescent Pharma Ltd) 30 tablet 3 x 10 tablets",
     "ingredients": "Tamoxifen citrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -321862,6 +321952,15 @@
     "gtin": "5020850497510",
     "product_name": "Phenylephrine 1mg/10ml solution for injection ampoules (Special Order) 5 ampoule",
     "ingredients": "Phenylephrine hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5020850498517",
+    "product_name": "Quinine dihydrochloride 300mg/10ml solution for infusion ampoules (Special Order) 5 ampoule",
+    "ingredients": "Quinine dihydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -337847,6 +337946,15 @@
     "gtin": "5024655007288",
     "product_name": "Famotidine 40mg tablets (Tillomed Laboratories Ltd) 56 tablet",
     "ingredients": "Famotidine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5024655009114",
+    "product_name": "Benzydamine 0.15% oromucosal spray sugar free (Tillomed Laboratories Ltd) 30 ml",
+    "ingredients": "Benzydamine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -374017,6 +374125,24 @@
     "gtin": "5036072008793",
     "product_name": "Clopidogrel 75mg tablets (Dr Reddy's Laboratories (UK) Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Clopidogrel",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5036072999848",
+    "product_name": "Nicotinell Fruit 4mg medicated chewing gum (Dr Reddy's Laboratories (UK) Ltd) 204 piece 17 x 12 pieces",
+    "ingredients": "Nicotine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5036072999862",
+    "product_name": "Nicotinell Mint 4mg medicated chewing gum (Dr Reddy's Laboratories (UK) Ltd) 204 piece 17 x 12 pieces",
+    "ingredients": "Nicotine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -439367,15 +439493,6 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5055215614240",
-    "product_name": "Quinine dihydrochloride 300mg/10ml solution for infusion ampoules (Special Order) 5 ampoule",
-    "ingredients": "Quinine dihydrochloride",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
     "gtin": "5055215640003",
     "product_name": "Acetic acid (glacial) 5% solution (Special Order) 200 ml",
     "ingredients": "Acetic acid glacial",
@@ -481238,6 +481355,33 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5060089610540",
+    "product_name": "Azithromycin 250mg tablets (Somex Pharma) 4 tablet",
+    "ingredients": "Azithromycin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060089610557",
+    "product_name": "Azithromycin 250mg tablets (Somex Pharma) 6 tablet",
+    "ingredients": "Azithromycin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060089610724",
+    "product_name": "Carbocisteine 375mg capsules (Somex Pharma) 120 capsule 8 x 15 capsules",
+    "ingredients": "Carbocisteine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5060089610731",
     "product_name": "Eropid 50mg tablets (Somex Pharma) 2 tablet",
     "ingredients": "Sildenafil citrate",
@@ -481337,6 +481481,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5060089611592",
+    "product_name": "Nitrofurantoin 100mg capsules (Somex Pharma) 30 capsule 3 x 10 capsules",
+    "ingredients": "Nitrofurantoin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5060089611608",
     "product_name": "Mebeverine 50mg/5ml oral suspension sugar free (Somex Pharma) 300 ml",
     "ingredients": "Mebeverine pamoate",
@@ -481376,6 +481529,15 @@
     "gtin": "5060089611820",
     "product_name": "Acamprosate 333mg gastro-resistant tablets (Somex Pharma) 168 tablet 12 x 14 tablets",
     "ingredients": "Acamprosate calcium",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060089619925",
+    "product_name": "Nitrofurantoin 50mg capsules (Somex Pharma) 30 capsule 3 x 10 capsules",
+    "ingredients": "Nitrofurantoin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -508349,6 +508511,15 @@
   {
     "gtin": "5060258142803",
     "product_name": "Povidone-Iodine 5% eye drops preservative free (Penlan Pharmaceuticals Ltd) 4 ml",
+    "ingredients": "Povidone-Iodine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060258142803",
+    "product_name": "Povidone-Iodine 5% eye drops 4ml unit dose preservative free (Penlan Pharmaceuticals Ltd) 1 unit dose",
     "ingredients": "Povidone-Iodine",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -536450,6 +536621,40 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5060464506819",
+    "product_name": "Escitalopram 10mg tablets (Flamingo Pharma (UK) Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Escitalopram oxalate",
+    "ingredients_with_risk_data": [
+      "Escitalopram oxalate"
+    ],
+    "has_cardiac_risk": true,
+    "cardiac_effects": [
+      "QT Prolongation",
+      "Tachycardia"
+    ],
+    "side_effects_summary": [
+      "QT Prolongation",
+      "Tachycardia"
+    ]
+  },
+  {
+    "gtin": "5060464506826",
+    "product_name": "Escitalopram 20mg tablets (Flamingo Pharma (UK) Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Escitalopram oxalate",
+    "ingredients_with_risk_data": [
+      "Escitalopram oxalate"
+    ],
+    "has_cardiac_risk": true,
+    "cardiac_effects": [
+      "QT Prolongation",
+      "Tachycardia"
+    ],
+    "side_effects_summary": [
+      "QT Prolongation",
+      "Tachycardia"
+    ]
+  },
+  {
     "gtin": "5060464506857",
     "product_name": "Flamingo Cold and Flu with Chesty Cough Relief 500mg/100mg/6.1mg capsules (Flamingo Pharma (UK) Ltd) 16 capsule 2 x 8 capsules",
     "ingredients": "Guaifenesin + Paracetamol + Phenylephrine hydrochloride",
@@ -539161,8 +539366,8 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5060540140142",
-    "product_name": "Levetiracetam 250mg tablets (Sciecure Pharma Ltd) 60 tablet 6 x 10 tablets",
+    "gtin": "5060540140159",
+    "product_name": "Levetiracetam 500mg tablets (Sciecure Pharma Ltd) 60 tablet 6 x 10 tablets",
     "ingredients": "Levetiracetam",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -539170,8 +539375,8 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5060540140159",
-    "product_name": "Levetiracetam 500mg tablets (Sciecure Pharma Ltd) 60 tablet 6 x 10 tablets",
+    "gtin": "5060540140173",
+    "product_name": "Levetiracetam 1g tablets (Sciecure Pharma Ltd) 60 tablet 6 x 10 tablets",
     "ingredients": "Levetiracetam",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -546827,7 +547032,7 @@
   },
   {
     "gtin": "5060623370473",
-    "product_name": "Olmesartan medoxomil 20mg tablets (Torrent Pharma (UK) Ltd) 28 tablet",
+    "product_name": "Olmesartan medoxomil 20mg tablets (Torrent Pharma (UK) Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Olmesartan medoxomil",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -546836,7 +547041,7 @@
   },
   {
     "gtin": "5060623370480",
-    "product_name": "Olmesartan medoxomil 40mg tablets (Torrent Pharma (UK) Ltd) 28 tablet",
+    "product_name": "Olmesartan medoxomil 40mg tablets (Torrent Pharma (UK) Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Olmesartan medoxomil",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -547502,7 +547707,7 @@
   },
   {
     "gtin": "5060623371289",
-    "product_name": "Irbesartan 150mg tablets (Torrent Pharma (UK) Ltd) 28 tablet",
+    "product_name": "Irbesartan 150mg tablets (Torrent Pharma (UK) Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Irbesartan",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -547511,7 +547716,7 @@
   },
   {
     "gtin": "5060623371296",
-    "product_name": "Irbesartan 300mg tablets (Torrent Pharma (UK) Ltd) 28 tablet",
+    "product_name": "Irbesartan 300mg tablets (Torrent Pharma (UK) Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Irbesartan",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -547520,7 +547725,7 @@
   },
   {
     "gtin": "5060623371302",
-    "product_name": "Irbesartan 75mg tablets (Torrent Pharma (UK) Ltd) 28 tablet",
+    "product_name": "Irbesartan 75mg tablets (Torrent Pharma (UK) Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Irbesartan",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -571225,9 +571430,27 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5391507148858",
+    "product_name": "Emtricitabine 200mg / Rilpivirine 25mg / Tenofovir alafenamide 25mg tablets (Gilead Sciences Ltd) 30 tablet",
+    "ingredients": "Emtricitabine + Rilpivirine hydrochloride + Tenofovir alafenamide fumarate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5391507148889",
     "product_name": "Emtricitabine 200mg / Rilpivirine 25mg / Tenofovir disoproxil 245mg tablets (Gilead Sciences Ltd) 30 tablet",
     "ingredients": "Emtricitabine + Rilpivirine hydrochloride + Tenofovir disoproxil",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5391507148896",
+    "product_name": "Emtricitabine 200mg / Tenofovir alafenamide 10mg tablets (Gilead Sciences Ltd) 30 tablet",
+    "ingredients": "Emtricitabine + Tenofovir alafenamide fumarate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -608653,7 +608876,7 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5714764111845",
+    "gtin": "5714764111838",
     "product_name": "Lorazepam 4mg/1ml solution for injection ampoules (Macure Pharma UK Ltd) 10 ampoule",
     "ingredients": "Lorazepam",
     "ingredients_with_risk_data": [],
@@ -613135,8 +613358,8 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "65060540140168",
-    "product_name": "Levetiracetam 750mg tablets (Sciecure Pharma Ltd) 60 tablet 6 x 10 tablets",
+    "gtin": "65060540140144",
+    "product_name": "Levetiracetam 250mg tablets (Sciecure Pharma Ltd) 60 tablet 6 x 10 tablets",
     "ingredients": "Levetiracetam",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -613144,8 +613367,8 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "65060540140175",
-    "product_name": "Levetiracetam 1g tablets (Sciecure Pharma Ltd) 60 tablet 6 x 10 tablets",
+    "gtin": "65060540140168",
+    "product_name": "Levetiracetam 750mg tablets (Sciecure Pharma Ltd) 60 tablet 6 x 10 tablets",
     "ingredients": "Levetiracetam",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -692380,6 +692603,24 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "7640158093054",
+    "product_name": "PKU GoLike Bar 5 30g bars (Nutrinovo Ltd) 40 bar",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "7640158093078",
+    "product_name": "PKU GoLike Bar 10 60g bars (Nutrinovo Ltd) 20 bar",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "7640159430711",
     "product_name": "Iclusig 15mg tablets (Incyte Biosciences UK Ltd) 60 tablet",
     "ingredients": "Ponatinib hydrochloride",
@@ -741935,6 +742176,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "8901175066810",
+    "product_name": "Deferasirox 90mg tablets (Milpharm Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Deferasirox",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "8901175066834",
     "product_name": "Deferasirox 360mg tablets (Milpharm Ltd) 30 tablet",
     "ingredients": "Deferasirox",
@@ -742046,6 +742296,24 @@
     "gtin": "8901175069712",
     "product_name": "Apixaban 5mg tablets (Milpharm Ltd) 56 tablet 4 x 14 tablets",
     "ingredients": "Apixaban",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8901175070121",
+    "product_name": "Digoxin 125microgram tablets (Milpharm Ltd) 28 tablet",
+    "ingredients": "Digoxin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8901175070138",
+    "product_name": "Digoxin 250microgram tablets (Milpharm Ltd) 28 tablet",
+    "ingredients": "Digoxin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -742169,6 +742437,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "8901175075942",
+    "product_name": "Prednisolone 5mg soluble tablets sugar free (Milpharm Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Prednisolone sodium phosphate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "8901175076406",
     "product_name": "Mycophenolate mofetil 500mg tablets (Milpharm Ltd) 50 tablet",
     "ingredients": "Mycophenolate mofetil",
@@ -742196,8 +742473,63 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "8901175076635",
+    "product_name": "Carbamazepine 200mg modified-release tablets (Milpharm Ltd) 56 tablet 4 x 14 tablets",
+    "ingredients": "Carbamazepine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8901175076642",
+    "product_name": "Carbamazepine 400mg modified-release tablets (Milpharm Ltd) 56 tablet 4 x 14 tablets",
+    "ingredients": "Carbamazepine",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8901175076727",
+    "product_name": "Hyoscine butylbromide 10mg tablets (Milpharm Ltd) 56 tablet 4 x 14 tablets",
+    "ingredients": "Hyoscine butylbromide",
+    "ingredients_with_risk_data": [
+      "Hyoscine butylbromide"
+    ],
+    "has_cardiac_risk": true,
+    "cardiac_effects": [
+      "Arrhythmia",
+      "Palpitations",
+      "Tachycardia"
+    ],
+    "side_effects_summary": [
+      "Arrhythmia",
+      "Palpitations",
+      "Tachycardia"
+    ]
+  },
+  {
+    "gtin": "8901175076826",
+    "product_name": "Fexofenadine 120mg tablets (Milpharm Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Fexofenadine hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "8901175077458",
     "product_name": "Buspirone 5mg tablets (Milpharm Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Buspirone hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8901175077465",
+    "product_name": "Buspirone 10mg tablets (Milpharm Ltd) 30 tablet 3 x 10 tablets",
     "ingredients": "Buspirone hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -742217,6 +742549,15 @@
     "gtin": "8901175078929",
     "product_name": "Ticagrelor 90mg tablets (Milpharm Ltd) 56 tablet 4 x 14 tablets",
     "ingredients": "Ticagrelor",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8901175079339",
+    "product_name": "Doxazosin 8mg tablets (Milpharm Ltd) 28 tablet 4 x 7 tablets",
+    "ingredients": "Doxazosin mesilate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -743006,6 +743347,159 @@
     "gtin": "8901463220979",
     "product_name": "Nebivolol 1.25mg tablets (Macleods Pharma UK Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Nebivolol hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269268554",
+    "product_name": "Ibuprofen 600mg tablets (Ascend Laboratories (UK) Ltd) 84 tablet 7 x 12 tablets",
+    "ingredients": "Ibuprofen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269269858",
+    "product_name": "Ibuprofen 200mg tablets (Ascend Laboratories (UK) Ltd) 24 tablet 2 x 12 tablets",
+    "ingredients": "Ibuprofen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269269865",
+    "product_name": "Ibuprofen 200mg tablets (Ascend Laboratories (UK) Ltd) 48 tablet 4 x 12 tablets",
+    "ingredients": "Ibuprofen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269269872",
+    "product_name": "Ibuprofen 200mg tablets (Ascend Laboratories (UK) Ltd) 84 tablet 7 x 12 tablets",
+    "ingredients": "Ibuprofen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269269889",
+    "product_name": "Ibuprofen 400mg tablets (Ascend Laboratories (UK) Ltd) 24 tablet 2 x 12 tablets",
+    "ingredients": "Ibuprofen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269269896",
+    "product_name": "Ibuprofen 400mg tablets (Ascend Laboratories (UK) Ltd) 48 tablet 4 x 12 tablets",
+    "ingredients": "Ibuprofen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269269902",
+    "product_name": "Ibuprofen 400mg tablets (Ascend Laboratories (UK) Ltd) 84 tablet 7 x 12 tablets",
+    "ingredients": "Ibuprofen",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269275415",
+    "product_name": "Aripiprazole 10mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 4 x 7 tablets",
+    "ingredients": "Aripiprazole",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269275422",
+    "product_name": "Aripiprazole 15mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 4 x 7 tablets",
+    "ingredients": "Aripiprazole",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269275439",
+    "product_name": "Aripiprazole 30mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 4 x 7 tablets",
+    "ingredients": "Aripiprazole",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269275798",
+    "product_name": "Aripiprazole 5mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 4 x 7 tablets",
+    "ingredients": "Aripiprazole",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269277846",
+    "product_name": "Varenicline 500microgram tablets (Ascend Laboratories (UK) Ltd) 56 tablet 4 x 14 tablets",
+    "ingredients": "Varenicline tartrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269277853",
+    "product_name": "Varenicline 1mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Varenicline tartrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269277860",
+    "product_name": "Varenicline 1mg tablets (Ascend Laboratories (UK) Ltd) 56 tablet 4 x 14 tablets",
+    "ingredients": "Varenicline tartrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269277877",
+    "product_name": "Varenicline 1mg tablets and Varenicline 500microgram tablets (Ascend Laboratories (UK) Ltd) 25 tablet 1 x (11 tablets + 14 tablets)",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269277884",
+    "product_name": "Varenicline 1mg tablets and Varenicline 500microgram tablets (Ascend Laboratories (UK) Ltd) 53 tablet 1 x (11 tablets + 42 tablets)",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269278478",
+    "product_name": "Varenicline 500microgram tablets (Ascend Laboratories (UK) Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Varenicline tartrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -744158,6 +744652,15 @@
     "gtin": "8903238503553",
     "product_name": "Etoricoxib 120mg tablets (Novumgen Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Etoricoxib",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8903238503591",
+    "product_name": "Metformin 1g tablets (Zydus Pharmaceuticals UK Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Metformin hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
