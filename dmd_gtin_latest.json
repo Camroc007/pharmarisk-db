@@ -3627,6 +3627,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "15060089610547",
+    "product_name": "Azithromycin 250mg tablets (Somex Pharma) 4 tablet",
+    "ingredients": "Azithromycin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "15060089610578",
     "product_name": "Azithromycin 500mg tablets (Somex Pharma) 3 tablet",
     "ingredients": "Azithromycin",
@@ -4233,15 +4242,6 @@
     "gtin": "15060380770377",
     "product_name": "Sodium valproate 400mg/4ml solution for injection vials (Seacross Pharmaceuticals Ltd) 5 vial",
     "ingredients": "Sodium valproate",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
-    "gtin": "15060380770988",
-    "product_name": "Cyclophosphamide 1g powder for solution for injection vials (Seacross Pharmaceuticals Ltd) 1 vial",
-    "ingredients": "Cyclophosphamide monohydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -37874,6 +37874,42 @@
   {
     "gtin": "4005808858729",
     "product_name": "Eucerin ATOControl Bath & Shower oil (Beiersdorf UK Ltd) 400 ml",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "4008976441168",
+    "product_name": "PKU GMPro Delight 15 oral powder 30g sachets tropical (Nutricia Ltd) 30 sachet",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "4008976441175",
+    "product_name": "PKU GMPro Delight 15 oral powder 30g sachets berry (Nutricia Ltd) 30 sachet",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "4008976441199",
+    "product_name": "PKU GMPro Delight 20 oral powder 40g sachets tropical (Nutricia Ltd) 30 sachet",
+    "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "4008976441212",
+    "product_name": "PKU GMPro Delight 20 oral powder 40g sachets berry (Nutricia Ltd) 30 sachet",
     "ingredients": "",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -95538,6 +95574,15 @@
     "gtin": "4032129116184",
     "product_name": "Zolmitriptan 5mg/0.1ml nasal spray unit dose (Grunenthal Ltd) 6 unit dose 6 x 0.1ml unit doses",
     "ingredients": "Zolmitriptan",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "4032129119765",
+    "product_name": "Adcal 1500mg chewable tablets (Grunenthal Ltd) 112 tablet",
+    "ingredients": "Calcium carbonate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -393863,15 +393908,6 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5051089991036",
-    "product_name": "Bisoprolol 7.5mg tablets (NorthStar Healthcare Unlimited Company) 28 tablet 2 x 14 tablets",
-    "ingredients": "Bisoprolol fumarate",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
     "gtin": "5051089991043",
     "product_name": "Bisoprolol 10mg tablets (NorthStar Healthcare Unlimited Company) 28 tablet 2 x 14 tablets",
     "ingredients": "Bisoprolol fumarate",
@@ -440528,6 +440564,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5055215644070",
+    "product_name": "Acetic acid (glacial) 10% solution (Special Order) 20 ml",
+    "ingredients": "Acetic acid glacial",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5055215660063",
     "product_name": "Morphine sulfate 100mg/50ml solution for infusion pre-filled syringes (Special Order) 1 pre-filled disposable injection",
     "ingredients": "Morphine sulfate",
@@ -453350,6 +453395,15 @@
     "gtin": "5056125000000",
     "product_name": "Dentomycin 2% dental gel (Henry Schein Ltd) 5 dose 5 x 0.5g doses",
     "ingredients": "Minocycline hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5056125000017",
+    "product_name": "Ledermix 30mg/g / 10mg/g dental paste (Henry Schein Ltd) 5 gram",
+    "ingredients": "Demeclocycline calcium + Triamcinolone acetonide",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -481949,15 +482003,6 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5060089610540",
-    "product_name": "Azithromycin 250mg tablets (Somex Pharma) 4 tablet",
-    "ingredients": "Azithromycin",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
     "gtin": "5060089610557",
     "product_name": "Azithromycin 250mg tablets (Somex Pharma) 6 tablet",
     "ingredients": "Azithromycin",
@@ -483589,15 +483634,6 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "5060098730178",
-    "product_name": "Ceftriaxone 2g powder for solution for injection vials (Stragen UK Ltd) 10 vial",
-    "ingredients": "Ceftriaxone sodium",
-    "ingredients_with_risk_data": [],
-    "has_cardiac_risk": false,
-    "cardiac_effects": [],
-    "side_effects_summary": []
-  },
-  {
     "gtin": "5060098730192",
     "product_name": "Piperacillin 2g / Tazobactam 250mg powder for solution for infusion vials (Stragen UK Ltd) 10 vial",
     "ingredients": "Piperacillin sodium + Tazobactam sodium",
@@ -483646,6 +483682,15 @@
     "gtin": "5060098730253",
     "product_name": "Milrinone 10mg/10ml concentrate for solution for infusion ampoules (Stragen UK Ltd) 10 ampoule",
     "ingredients": "Milrinone",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060098730291",
+    "product_name": "Ceftriaxone 2g powder for solution for injection vials (Stragen UK Ltd) 10 vial",
+    "ingredients": "Ceftriaxone sodium",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -505483,6 +505528,24 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5060209735313",
+    "product_name": "Diclofenac 1.16% gel (Aspire Pharma Ltd) 100 gram",
+    "ingredients": "Diclofenac diethylammonium",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060209735320",
+    "product_name": "Diclofenac 2.32% gel (Aspire Pharma Ltd) 100 gram",
+    "ingredients": "Diclofenac diethylammonium",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5060209735368",
     "product_name": "Teriston 75microgram tablets (Aspire Pharma Ltd) 28 tablet 2 x 14 tablets",
     "ingredients": "Levothyroxine sodium anhydrous",
@@ -519381,6 +519444,15 @@
   {
     "gtin": "5060380770974",
     "product_name": "Cyclophosphamide 500mg powder for solution for injection vials (Seacross Pharmaceuticals Ltd) 1 vial",
+    "ingredients": "Cyclophosphamide monohydrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5060380770981",
+    "product_name": "Cyclophosphamide 1g powder for solution for injection vials (Seacross Pharmaceuticals Ltd) 1 vial",
     "ingredients": "Cyclophosphamide monohydrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -562981,9 +563053,27 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5061114620268",
+    "product_name": "Acrik 600mg (8mmol) Slow Release tablets (Vekade Pharma Ltd) 100 tablet",
+    "ingredients": "Potassium chloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5061114620329",
     "product_name": "AalfaZinc 125mg effervescent tablets (Vekade Pharma Ltd) 90 tablet 6 x 15 tablets",
     "ingredients": "Zinc sulfate monohydrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5061114620381",
+    "product_name": "Aacolr D3 20,000unit tablets (Vekade Pharma Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Colecalciferol",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -563019,6 +563109,15 @@
   {
     "gtin": "5061114620503",
     "product_name": "Amegac 100mg capsules (Vekade Pharma Ltd) 30 capsule 3 x 10 capsules",
+    "ingredients": "Magnesium citrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5061114620527",
+    "product_name": "Amegac 200mg tablets (Vekade Pharma Ltd) 30 tablet 3 x 10 tablets",
     "ingredients": "Magnesium citrate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -563080,6 +563179,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5061114620848",
+    "product_name": "Athine 100mg tablets (Vekade Pharma Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Thiamine hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5061114620893",
     "product_name": "Abotin 5mg tablets (Vekade Pharma Ltd) 30 tablet 3 x 10 tablets",
     "ingredients": "Biotin",
@@ -563089,9 +563197,27 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5061114621005",
+    "product_name": "Alcifal D3 400unit tablets (Vekade Pharma Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Colecalciferol",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5061114621012",
     "product_name": "Alcifal D3 1.5g/400unit effervescent tablets (Vekade Pharma Ltd) 60 tablet 4 x 15 tablets",
     "ingredients": "Calcium carbonate + Colecalciferol",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5061114621081",
+    "product_name": "Acyano B12 50microgram tablets (Vekade Pharma Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Cyanocobalamin",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -563116,6 +563242,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "5061114621135",
+    "product_name": "Bicarion Sodium Bicarb 600mg tablets (Vekade Pharma Ltd) 100 tablet",
+    "ingredients": "Sodium bicarbonate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "5061114621197",
     "product_name": "Afermate 210mg tablets (Vekade Pharma Ltd) 90 tablet 9 x 10 tablets",
     "ingredients": "Ferrous fumarate",
@@ -563127,6 +563262,15 @@
   {
     "gtin": "5061114621203",
     "product_name": "Afermate 305mg capsules (Vekade Pharma Ltd) 100 capsule",
+    "ingredients": "Ferrous fumarate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5061114621210",
+    "product_name": "Afermate 322mg tablets (Vekade Pharma Ltd) 30 tablet 3 x 10 tablets",
     "ingredients": "Ferrous fumarate",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
@@ -563164,6 +563308,15 @@
     "gtin": "5061114621357",
     "product_name": "A-Magox 500mg capsules (Vekade Pharma Ltd) 30 capsule 3 x 10 capsules",
     "ingredients": "Magnesium oxide",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5061114621395",
+    "product_name": "Pyridex 50mg tablets (Vekade Pharma Ltd) 30 tablet 3 x 10 tablets",
+    "ingredients": "Pyridoxine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -563497,6 +563650,15 @@
     "gtin": "5065002820013",
     "product_name": "ClinOptic HA 0.21% eye drops preservative free (Warneford Healthcare Ltd) 10 ml",
     "ingredients": "",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5065002820037",
+    "product_name": "Lidocaine 6.5mg/actuation / Phenylephrine 0.65mg/actuation nasal spray (Galen Ltd) 2.5 ml",
+    "ingredients": "Lidocaine hydrochloride + Phenylephrine hydrochloride",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -566657,6 +566819,15 @@
     "gtin": "5065026458001",
     "product_name": "Zoledronic acid 4mg/100ml solution for infusion vials (Unicorn Pharmaceuticals Ltd) 1 vial",
     "ingredients": "Zoledronic acid monohydrate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "5065026458018",
+    "product_name": "Levetiracetam 500mg/5ml concentrate for solution for infusion vials (Unicorn Pharmaceuticals Ltd) 10 vial",
+    "ingredients": "Levetiracetam",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
@@ -691775,6 +691946,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "7613421039097",
+    "product_name": "Bisoprolol 7.5mg tablets (NorthStar Healthcare Unlimited Company) 28 tablet 2 x 14 tablets",
+    "ingredients": "Bisoprolol fumarate",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "7613421039608",
     "product_name": "Kesimpta Sensoready 20mg/0.4ml solution for injection pre-filled pens (Novartis Pharmaceuticals UK Ltd) 1 pre-filled disposable injection",
     "ingredients": "Ofatumumab",
@@ -723356,7 +723536,7 @@
     "side_effects_summary": []
   },
   {
-    "gtin": "8585000411176",
+    "gtin": "8585000411138",
     "product_name": "Sodium chloride 0.9% infusion 500ml bags (B.Braun Medical Ltd) 20 bag",
     "ingredients": "Sodium chloride",
     "ingredients_with_risk_data": [],
@@ -744631,6 +744811,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "8902269262125",
+    "product_name": "Riluzole 50mg tablets (Ascend Laboratories (UK) Ltd) 56 tablet 4 x 14 tablets",
+    "ingredients": "Riluzole",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "8902269264150",
     "product_name": "Cefuroxime 250mg tablets (Ascend Laboratories (UK) Ltd) 14 tablet 2 x 7 tablets",
     "ingredients": "Cefuroxime axetil",
@@ -744829,6 +745018,24 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "8902269272056",
+    "product_name": "Tolvaptan 15mg tablets (Ascend Laboratories (UK) Ltd) 10 tablet",
+    "ingredients": "Tolvaptan",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269272063",
+    "product_name": "Tolvaptan 30mg tablets (Ascend Laboratories (UK) Ltd) 10 tablet",
+    "ingredients": "Tolvaptan",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "8902269272490",
     "product_name": "Eslicarbazepine 200mg tablets (Ascend Laboratories (UK) Ltd) 60 tablet 6 x 10 tablets",
     "ingredients": "Eslicarbazepine acetate",
@@ -744901,6 +745108,33 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "8902269274784",
+    "product_name": "Sitagliptin 25mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Sitagliptin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269274791",
+    "product_name": "Sitagliptin 50mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Sitagliptin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269274807",
+    "product_name": "Sitagliptin 100mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 2 x 14 tablets",
+    "ingredients": "Sitagliptin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "8902269275415",
     "product_name": "Aripiprazole 10mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 4 x 7 tablets",
     "ingredients": "Aripiprazole",
@@ -744964,6 +745198,15 @@
     "side_effects_summary": []
   },
   {
+    "gtin": "8902269277440",
+    "product_name": "Tamsulosin 400microgram modified-release capsules (Ascend Laboratories (UK) Ltd) 30 capsule 3 x 10 capsules",
+    "ingredients": "Tamsulosin hydrochloride",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
     "gtin": "8902269277471",
     "product_name": "Gabapentin 100mg capsules (Ascend Laboratories (UK) Ltd) 100 capsule 10 x 10 capsules",
     "ingredients": "Gabapentin",
@@ -744985,6 +745228,15 @@
     "gtin": "8902269277495",
     "product_name": "Gabapentin 400mg capsules (Ascend Laboratories (UK) Ltd) 100 capsule 10 x 10 capsules",
     "ingredients": "Gabapentin",
+    "ingredients_with_risk_data": [],
+    "has_cardiac_risk": false,
+    "cardiac_effects": [],
+    "side_effects_summary": []
+  },
+  {
+    "gtin": "8902269277501",
+    "product_name": "Rasagiline 1mg tablets (Ascend Laboratories (UK) Ltd) 28 tablet 4 x 7 tablets",
+    "ingredients": "Rasagiline",
     "ingredients_with_risk_data": [],
     "has_cardiac_risk": false,
     "cardiac_effects": [],
